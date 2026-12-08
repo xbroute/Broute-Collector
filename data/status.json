@@ -1,26 +1,26 @@
 {
-  "total_configs": 3898,
-  "online_configs": 3276,
-  "offline_configs": 468,
-  "unknown_configs": 154,
-  "removed_configs": 175,
-  "secure_configs": 2779,
-  "countries": 42,
+  "total_configs": 3921,
+  "online_configs": 696,
+  "offline_configs": 272,
+  "unknown_configs": 2953,
+  "removed_configs": 179,
+  "secure_configs": 2796,
+  "countries": 41,
   "active_sources": 31,
-  "last_update": "2026-12-07T12:28:11Z",
+  "last_update": "2026-12-08T02:29:53Z",
   "validation": {
     "budget": 500,
-    "candidates": 3898,
+    "candidates": 968,
     "selected": 500,
-    "deferred": 3398,
-    "new_unvalidated": 654,
+    "deferred": 468,
+    "new_unvalidated": 164,
     "validator_errors": 0,
     "validated_successfully": 500
   },
   "collection": {
     "requested": 31,
-    "succeeded": 31,
-    "failed": 0,
-    "retained_unavailable_configs": 0
+    "succeeded": 30,
+    "failed": 1,
+    "retained_unavailable_configs": 2953
   }
 }
