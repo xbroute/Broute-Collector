@@ -27,12 +27,4 @@ trojan://mitivpn@167.82.64.46:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece23
 trojan://mitivpn@167.82.64.46:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn-s1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=play.google.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%40xbroute
 trojan://mitivpn@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F%2Bmehrosaboran&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn-s1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=www.google.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%40xbroute
 trojan://mitivpn@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn-s1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=www.google.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%40xbroute
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#%40xbroute
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#%40xbroute
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&fp=chrome#%40xbroute
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&allowInsecure=true#%40xbroute
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#%40xbroute
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#%40xbroute
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20%40xbroute
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#%40xbroute
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%40xbroute
+trojan://UX82473651@45.135.228.80:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=faithful-lemming.otter826.click#%40xbroute
